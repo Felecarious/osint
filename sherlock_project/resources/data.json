@@ -28,15 +28,7 @@
     "url": "https://www.9gag.com/u/{}",
     "urlMain": "https://www.9gag.com/",
     "username_claimed": "blue"
-  },
-  "APClips": {
-    "errorMsg": "Amateur Porn Content Creators",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://apclips.com/{}",
-    "urlMain": "https://apclips.com/",
-    "username_claimed": "onlybbyraq"
-  },
+   },
   "About.me": {
     "errorType": "status_code",
     "url": "https://about.me/{}",
@@ -49,15 +41,7 @@
     "url": "https://independent.academia.edu/{}",
     "urlMain": "https://www.academia.edu/",
     "username_claimed": "blue"
-  },
-  "AdmireMe.Vip": {
-    "errorMsg": "Page Not Found",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://admireme.vip/{}",
-    "urlMain": "https://admireme.vip/",
-    "username_claimed": "DemiDevil"
-  },
+   },
   "Airbit": {
     "errorType": "status_code",
     "url": "https://airbit.com/{}",
@@ -69,14 +53,6 @@
     "url": "https://www.airliners.net/user/{}/profile/photos",
     "urlMain": "https://www.airliners.net/",
     "username_claimed": "yushinlin"
-  },
-  "All Things Worn": {
-    "errorMsg": "Sell Used Panties",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://www.allthingsworn.com/profile/{}",
-    "urlMain": "https://www.allthingsworn.com",
-    "username_claimed": "pink"
   },
   "AllMyLinks": {
     "errorMsg": "Page not found",
@@ -298,13 +274,7 @@
     "urlProbe": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor={}.bsky.social",
     "urlMain": "https://bsky.app/",
     "username_claimed": "mcuban"
-  },
-  "BongaCams": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://pt.bongacams.com/profile/{}",
-    "urlMain": "https://pt.bongacams.com",
-    "username_claimed": "asuna-black"
+  
   },
   "Bookcrossing": {
     "errorType": "status_code",
@@ -444,14 +414,7 @@
     "url": "https://profil.chatujme.cz/{}",
     "urlMain": "https://chatujme.cz/",
     "username_claimed": "david"
-  },
-  "ChaturBate": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://chaturbate.com/{}",
-    "urlMain": "https://chaturbate.com",
-    "username_claimed": "cute18cute"
-  },
+   },
   "Chess": {
     "errorMsg": "Username is valid",
     "errorType": "message",
@@ -804,13 +767,7 @@
     "url": "https://forums.envato.com/u/{}",
     "urlMain": "https://forums.envato.com/",
     "username_claimed": "enabled"
-  },
-  "Erome": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://www.erome.com/{}",
-    "urlMain": "https://www.erome.com/",
-    "username_claimed": "bob"
+
   },
   "Exposure": {
     "errorType": "status_code",
@@ -894,15 +851,7 @@
     "url": "https://fortnitetracker.com/profile/all/{}",
     "urlMain": "https://fortnitetracker.com/challenges",
     "username_claimed": "blue"
-  },
-  "Forum Ophilia": {
-    "errorMsg": "that user does not exist",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://www.forumophilia.com/profile.php?mode=viewprofile&u={}",
-    "urlMain": "https://www.forumophilia.com/",
-    "username_claimed": "bob"
-  },
+   },
   "Fosstodon": {
     "errorType": "status_code",
     "regexCheck": "^[a-zA-Z0-9_]{1,30}$",
@@ -1166,15 +1115,7 @@
     "url": "https://hashnode.com/@{}",
     "urlMain": "https://hashnode.com",
     "username_claimed": "blue"
-  },
-  "Heavy-R": {
-    "errorMsg": "Channel not found",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://www.heavy-r.com/user/{}",
-    "urlMain": "https://www.heavy-r.com/",
-    "username_claimed": "kilroy222"
-  },
+   },
   "Hive Blog": {
     "errorMsg": "<title>User Not Found - Hive</title>",
     "errorType": "message",
@@ -1251,14 +1192,7 @@
     "url": "https://community.icons8.com/u/{}/summary",
     "urlMain": "https://community.icons8.com/",
     "username_claimed": "thefourCraft"
-  },
-  "Image Fap": {
-    "errorMsg": "Not found",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://www.imagefap.com/profile/{}",
-    "urlMain": "https://www.imagefap.com/",
-    "username_claimed": "blue"
+ 
   },
   "ImgUp.cz": {
     "errorType": "status_code",
@@ -1533,14 +1467,6 @@
     "urlMain": "https://lottiefiles.com/",
     "username_claimed": "lottiefiles"
   },
-  "LushStories": {
-    "errorType": "response_url",
-    "errorUrl": "https://www.lushstories.com/login",
-    "isNSFW": true,
-    "url": "https://www.lushstories.com/profile/{}",
-    "urlMain": "https://www.lushstories.com/",
-    "username_claimed": "chris_brown"
-  },
   "MMORPG Forum": {
     "errorType": "status_code",
     "url": "https://forums.mmorpg.com/profile/{}",
@@ -1589,15 +1515,7 @@
     "urlMain": "https://monkeytype.com/",
     "urlProbe": "https://api.monkeytype.com/users/{}/profile",
     "username_claimed": "Lost_Arrow"
-  },
-  "Motherless": {
-    "errorMsg": "no longer a member",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://motherless.com/m/{}",
-    "urlMain": "https://motherless.com/",
-    "username_claimed": "hacker"
-  },
+    },
   "Motorradfrage": {
     "errorType": "status_code",
     "url": "https://www.motorradfrage.net/nutzer/{}",
@@ -1937,15 +1855,7 @@
     "url": "https://www.plurk.com/{}",
     "urlMain": "https://www.plurk.com/",
     "username_claimed": "plurkoffice"
-  },
-  "PocketStars": {
-    "errorMsg": "Join Your Favorite Adult Stars",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://pocketstars.com/{}",
-    "urlMain": "https://pocketstars.com/",
-    "username_claimed": "hacker"
-  },
+   },
   "Pokemon Showdown": {
     "errorType": "status_code",
     "url": "https://pokemonshowdown.com/users/{}",
@@ -1971,13 +1881,7 @@
     "url": "https://polymart.org/user/{}",
     "urlMain": "https://polymart.org/",
     "username_claimed": "craciu25yt"
-  },
-  "Pornhub": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://pornhub.com/users/{}",
-    "urlMain": "https://pornhub.com/",
-    "username_claimed": "blue"
+
   },
   "ProductHunt": {
     "errorType": "status_code",
@@ -2049,14 +1953,7 @@
     "url": "https://forum.rclone.org/u/{}",
     "urlMain": "https://forum.rclone.org/",
     "username_claimed": "ncw"
-  },
-  "RedTube": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://www.redtube.com/users/{}",
-    "urlMain": "https://www.redtube.com/",
-    "username_claimed": "hacker"
-  },
+    },
   "Redbubble": {
     "errorType": "status_code",
     "url": "https://www.redbubble.com/people/{}",
@@ -2112,15 +2009,7 @@
     "url": "https://www.roblox.com/user.aspx?username={}",
     "urlMain": "https://www.roblox.com/",
     "username_claimed": "bluewolfekiller"
-  },
-  "RocketTube": {
-    "errorMsg": "OOPS! Houston, we have a problem",
-    "errorType": "message",
-    "isNSFW": true,
-    "url": "https://www.rockettube.com/{}",
-    "urlMain": "https://www.rockettube.com/",
-    "username_claimed": "Tatteddick5600"
-  },
+   },
   "RoyalCams": {
     "errorType": "status_code",
     "url": "https://royalcams.com/profile/{}",
@@ -2497,14 +2386,7 @@
     "url": "https://{}.tistory.com/",
     "urlMain": "https://www.tistory.com/",
     "username_claimed": "notice"
-  },
-  "TnAFlix": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://www.tnaflix.com/profile/{}",
-    "urlMain": "https://www.tnaflix.com/",
-    "username_claimed": "hacker"
-  },
+   },
   "TradingView": {
     "errorType": "status_code",
     "request_method": "GET",
@@ -2801,14 +2683,7 @@
     "url": "https://xboxgamertag.com/search/{}",
     "urlMain": "https://xboxgamertag.com/",
     "username_claimed": "red"
-  },
-  "Xvideos": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://xvideos.com/profiles/{}",
-    "urlMain": "https://xvideos.com/",
-    "username_claimed": "blue"
-  },
+   },
   "YandexMusic": {
     "__comment__": "The first and third errorMsg relate to geo-restrictions and bot detection/captchas.",
     "errorMsg": [
@@ -2834,14 +2709,7 @@
     "url": "https://youpic.com/photographer/{}/",
     "urlMain": "https://youpic.com/",
     "username_claimed": "blue"
-  },
-  "YouPorn": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://youporn.com/uservids/{}",
-    "urlMain": "https://youporn.com",
-    "username_claimed": "blue"
-  },
+   },
   "YouTube": {
     "errorType": "status_code",
     "url": "https://www.youtube.com/@{}",
@@ -3251,15 +3119,7 @@
     "url": "https://write.as/{}",
     "urlMain": "https://write.as",
     "username_claimed": "pylapp"
-  },
-  "xHamster": {
-    "errorType": "status_code",
-    "isNSFW": true,
-    "url": "https://xhamster.com/users/{}",
-    "urlMain": "https://xhamster.com",
-    "urlProbe": "https://xhamster.com/users/{}?old_browser=true",
-    "username_claimed": "blue"
-  },
+   },
   "znanylekarz.pl": {
     "errorType": "status_code",
     "url": "https://www.znanylekarz.pl/{}",
