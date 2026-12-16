@@ -1,0 +1,26 @@
+{
+    "system_metadata": {
+        "classification": "RESTRICTED // OSINT INTERNAL",
+        "generation_timestamp": "2026-11-16 12:31:32",
+        "target_identifier": "172.24.100.126",
+        "execution_environment": "Windows-Native x64 / Python 3.14",
+        "module_deployed": "network",
+        "total_records_discovered": 4
+    },
+    "infrastructure_topology": {
+        "primary_ipv4_endpoint": "172.24.100.126",
+        "reverse_ptr_record": "No reverse PTR configuration detected",
+        "harvested_dns_records": {
+            "MX": [
+                "No public records discovered"
+            ],
+            "TXT": [
+                "No public records discovered"
+            ],
+            "NS": [
+                "No public records discovered"
+            ]
+        },
+        "whois_ownership_profile": "WHOIS lookup unavailable or timed out"
+    }
+}

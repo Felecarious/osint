@@ -1,0 +1,49 @@
+{
+    "report_type": "network",
+    "target": "google.com",
+    "generated_at": "20261202_131629",
+    "results": {
+        "domain": "google.com",
+        "timestamp": "2026-12-02T13:16:29.016011",
+        "ip_addresses": [
+            "142.250.217.14"
+        ],
+        "reverse_dns": [
+            {
+                "ip": "142.250.217.14",
+                "hostname": "pnlgaa-as-in-f14.1e100.net"
+            }
+        ],
+        "dns_records": {
+            "MX": [
+                "10 smtp.google.com."
+            ],
+            "NS": [
+                "ns1.google.com.",
+                "ns2.google.com.",
+                "ns4.google.com.",
+                "ns3.google.com."
+            ],
+            "TXT": [
+                "\"onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0\"",
+                "\"docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e\"",
+                "\"apple-domain-verification=30afIBcvSuDV2PLX\"",
+                "\"google-site-verification=TV9-DBe4R80X4v0M4U_bd_J9cpOJM0nikft0jAgjmsQ\"",
+                "\"MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB\"",
+                "\"facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95\"",
+                "\"work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6\"",
+                "\"_r4rd1pvwyrpi7sw4a3hzmw8e51yh9td\"",
+                "\"docusign=1b0a6754-49b1-4db5-8540-d2c12664b289\"",
+                "\"onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc\"",
+                "\"arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K\"",
+                "\"cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b\"",
+                "\"Z29vZ2xl\"",
+                "\"v=spf1 include:_spf.google.com ~all\"",
+                "\"google-site-verification=wD8N7i1JTNTkezJ49swvWW48f8_9xveREV4oB-0Hf5o\"",
+                "\"google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0\"",
+                "\"globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=\""
+            ]
+        },
+        "errors": []
+    }
+}

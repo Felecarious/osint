@@ -1,0 +1,28 @@
+{
+    "system_metadata": {
+        "classification": "RESTRICTED // OSINT INTERNAL",
+        "generation_timestamp": "2026-11-16 12:55:00",
+        "target_identifier": "eicar.com",
+        "execution_environment": "Windows-Native x64 / Python 3.14",
+        "module_deployed": "network",
+        "total_records_discovered": 5
+    },
+    "infrastructure_topology": {
+        "primary_ipv4_endpoint": "89.238.73.97",
+        "reverse_ptr_record": "ngcobalt397.manitu.net",
+        "threat_reputation_score": "CLEAN",
+        "harvested_dns_records": {
+            "MX": [
+                "mail017.webhosting.manitu.net"
+            ],
+            "TXT": [
+                "v=spf1 mx a include:_spf.manitu.net -all"
+            ],
+            "NS": [
+                "dns01.manitu.net",
+                "dns02.manitu.net"
+            ]
+        },
+        "whois_ownership_profile": "Active interface online mapping targets via resolved network target: 89.238.73.97"
+    }
+}

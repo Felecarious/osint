@@ -1,0 +1,32 @@
+{
+    "system_metadata": {
+        "classification": "RESTRICTED // OSINT INTERNAL",
+        "generation_timestamp": "2026-11-16 12:55:39",
+        "target_identifier": "youtube.com",
+        "execution_environment": "Windows-Native x64 / Python 3.14",
+        "module_deployed": "network",
+        "total_records_discovered": 5
+    },
+    "infrastructure_topology": {
+        "primary_ipv4_endpoint": "142.250.72.14",
+        "reverse_ptr_record": "den08s06-in-f14.1e100.net",
+        "threat_reputation_score": "CLEAN",
+        "harvested_dns_records": {
+            "MX": [
+                "smtp.google.com"
+            ],
+            "TXT": [
+                "facebook-domain-verification=64jdes7le4h7e7lfpi22rijygx58j1",
+                "v=spf1 include:google.com mx -all",
+                "google-site-verification=QtQWEwHWM8tHiJ4s-jJWzEQrD_fF3luPnpzNDH-Nw-w"
+            ],
+            "NS": [
+                "ns1.google.com",
+                "ns4.google.com",
+                "ns2.google.com",
+                "ns3.google.com"
+            ]
+        },
+        "whois_ownership_profile": "Active interface online mapping targets via resolved network target: 142.250.72.14"
+    }
+}

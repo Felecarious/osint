@@ -1,0 +1,66 @@
+{
+    "system_metadata": {
+        "classification": "RESTRICTED // OSINT INTERNAL",
+        "generation_timestamp": "2026-11-16 12:53:33",
+        "target_identifier": "roblox.com",
+        "execution_environment": "Windows-Native x64 / Python 3.14",
+        "module_deployed": "network",
+        "total_records_discovered": 5
+    },
+    "infrastructure_topology": {
+        "primary_ipv4_endpoint": "128.116.30.3",
+        "reverse_ptr_record": "No reverse PTR configuration detected",
+        "threat_reputation_score": "CLEAN",
+        "harvested_dns_records": {
+            "MX": [
+                "alt4.aspmx.l.google.com",
+                "aspmx.l.google.com",
+                "alt3.aspmx.l.google.com",
+                "alt2.aspmx.l.google.com",
+                "alt1.aspmx.l.google.com"
+            ],
+            "TXT": [
+                "airtable-verification=76192b13c79bb96bc8dc2c6cc52931a9",
+                "google-site-verification=BfkEEZ1dsSAEJIS1yV2prCFgO8zboMYioG1c9VITB5Y",
+                "docker-verification=c4c1f9b2-ec67-4e81-932a-d0901bfe3ec8",
+                "stripe-verification=20b1c5cc2088de9c7ab305e2d1455be903a42175ffd8a69034b3a231665c1b66",
+                "stripe-verification=b4b0304bd523728ef00a8a9701699dc781cb2733d29108637377e5c16e2bb2e6",
+                "v=spf1 include:_spf.google.com ip4:50.232.73.154/32 ip4:64.124.125.0/26 ip4:208.185.173.0/24 ip4:208.185.116.0/25 ip4:64.125.149.0/24 ip4:8.42.96.0/24 ip4:216.200.230.0/24 ip4:8.42.100.0/24 include:_spf_20190122.roblox.com include:mail.zendesk.com -all",
+                "_x1vqsgw9maigoafo0bxuxi3rlobarzi",
+                "docusign=f4bd74a3-5d72-4e08-beb5-e6936e0c08ee",
+                "awx-verification=OtWFnwITSj6k-oqisNXUB56NZlNTXo6gZghV18zgb_I",
+                "slack-domain-verification=tOXc1vdAStyaHLdFO66ghB9rtuFbMcMXaT3RviGB",
+                "awx-verification=RH4jLohK3QZtMAm_O01QlXn--RopUt_i5-vuqYCoc28",
+                "cursor-domain-verification-es113k=aRQcoJrZ8VAqlgehtPZpvqbNi",
+                "ZOOM_verify_lMeKFSo1Tq22CpfWknKT3A",
+                "openai-domain-verification=dv-xsXfn7ITEPtbGzeIsvIE9ZsY",
+                "projectdiscovery-verification=849645bafc",
+                "hcp-domain-verification=4fe724b224f8665817b970b4cf9d41432119d0a8d7df547ab9d855405ed98df0",
+                "canva-site-verification=HqTNMHwVpwjaPKTDBYBeOQ",
+                "atlassian-domain-verification=TRNSmfCcYn22IqU1Q7y4OOU8BMHhZJru/qaj1RRP09wybG/vli6QA/GlDy5DiHlC",
+                "asv=3196d2e734455753221e7819d1c081d4",
+                "rpaii9qhgu8k5o721gogq8h4b7",
+                "MS=ms35973480",
+                "wrike-verification=Mzc5OTIyMTo2MjJkODg0ODc4ZGMzODM1OWUzZWY4NmNkZjRmN2JkNWQwMjQ3MjliYmQ5MjIyMGI2ZDBmY2E3NzJlNzdhMDE5",
+                "work-accounts-domain-verification=Vuq8HG6vYrBHHsgccu7oMzGiC7fMoJ",
+                "apple-domain-verification=2K2yyRHWOTtsNXj8",
+                "docusign=87e6c56c-d05e-49fb-b9e4-44e893597e5a",
+                "spycloud-domain-verification=92156356-5b94-4b1a-8346-16360c74b060",
+                "_nglrwy78ihfxn8jlvnzokktgjrh4d36",
+                "zendeskverification.roblox.com",
+                "_a9cffqfxf1959e73i8s27rbks5e14gg",
+                "anthropic-domain-verification-b6v3qb=ol0z6i5UA7OpwvvbwlyTmRdpz",
+                "stripe-verification=352a73068ad6747757692cb324fa82815c5d1aac0df46122bb292ee6e7a6a504",
+                "stripe-verification=d9a22bf4ff3fa1e244325bc511ff7832423ea2312809396df010807307102d73",
+                "dropbox-domain-verification=ek74bxiun7me"
+            ],
+            "NS": [
+                "nspx3.roblox.us",
+                "nspx2.roblox.net",
+                "nspx1.roblox.com",
+                "nspx4.roblox.co.uk"
+            ]
+        },
+        "whois_ownership_profile": "Active interface online mapping targets via resolved network target: 128.116.30.3"
+    }
+}

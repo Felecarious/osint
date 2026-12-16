@@ -1,0 +1,27 @@
+{
+    "system_metadata": {
+        "classification": "RESTRICTED // OSINT INTERNAL",
+        "generation_timestamp": "2026-11-16 12:55:27",
+        "target_identifier": "scanme.nmap.org",
+        "execution_environment": "Windows-Native x64 / Python 3.14",
+        "module_deployed": "network",
+        "total_records_discovered": 5
+    },
+    "infrastructure_topology": {
+        "primary_ipv4_endpoint": "45.33.32.156",
+        "reverse_ptr_record": "scanme.nmap.org",
+        "threat_reputation_score": "CLEAN",
+        "harvested_dns_records": {
+            "MX": [
+                "No public records discovered"
+            ],
+            "TXT": [
+                "No public records discovered"
+            ],
+            "NS": [
+                "No public records discovered"
+            ]
+        },
+        "whois_ownership_profile": "Active interface online mapping targets via resolved network target: 45.33.32.156"
+    }
+}
