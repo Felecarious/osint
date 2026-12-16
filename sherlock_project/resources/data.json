@@ -2009,12 +2009,6 @@
     "url": "https://www.roblox.com/user.aspx?username={}",
     "urlMain": "https://www.roblox.com/",
     "username_claimed": "bluewolfekiller"
-   },
-  "RoyalCams": {
-    "errorType": "status_code",
-    "url": "https://royalcams.com/profile/{}",
-    "urlMain": "https://royalcams.com",
-    "username_claimed": "asuna-black"
   },
   "Ruby Forums": {
     "errorMsg": "Oops! That page doesn’t exist or is private.",
